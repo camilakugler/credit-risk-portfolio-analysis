@@ -1,6 +1,6 @@
 # Análise Histórica de Risco de Crédito | Lending Club
 
-Projeto final do bootcamp de Data Analytics da TripleTen. Análise descritiva de uma carteira histórica de empréstimos da Lending Club, utilizando Python, PostgreSQL e Power BI para investigar a concentração de contratos classificados como `Charged Off` e apoiar a discussão de políticas de monitoramento de risco de crédito.
+Análise descritiva de uma carteira histórica de empréstimos da Lending Club, utilizando Python, PostgreSQL e Power BI para investigar a concentração de contratos classificados como `Charged Off` e apoiar a discussão de políticas de monitoramento de risco de crédito.
 
 [Dashboard interativo (Power BI)](dashboard/projeto_analise_de_credito_tripleten.pbix) · [Apresentação em PDF](presentation/analise_credito.pdf) · [Fonte dos dados](data/README.md)
 
